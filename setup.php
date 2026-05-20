@@ -1,6 +1,4 @@
 <?php
-// Run only after importing schema.sql
-// php setup.php
 require_once __DIR__ . '/app/config/database.php';
 
 $email = 'admin@azurcove.com';

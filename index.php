@@ -39,7 +39,7 @@ try {
             <p class="room-price">$<?= number_format($room['price'], 2) ?> / night</p>
             <p class="room-capacity">Up to <?= (int)$room['capacity'] ?> guests</p>
             <?php if (!empty($_SESSION['user_id'])): ?>
-                <a href="/app/reservations/create.php?room_id=<?= (int)$room['id'] ?>" class="btn">Book Now</a>
+                <a href="/reserve.php?room_id=<?= (int)$room['id'] ?>" class="btn">Book Now</a>
             <?php else: ?>
                 <a href="/app/auth/login.php" class="btn">Login to Book</a>
             <?php endif; ?>

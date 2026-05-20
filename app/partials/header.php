@@ -21,6 +21,7 @@ unset($_SESSION['_old']);
         <a href="/index.php" class="brand">Azur Cove Hotel</a>
         <ul class="nav-links">
             <li><a href="/index.php">Rooms</a></li>
+            <li><a href="/services.php">Services</a></li>
             <?php if (!empty($_SESSION['user_id'])): ?>
                 <li><a href="/app/user/profile.php">My Account</a></li>
                 <li><a href="/app/auth/logout.php">Logout</a></li>
